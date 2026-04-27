@@ -3,7 +3,7 @@
 ## Modes
 
 * **bootstrap**
-  Create user, add sudo, install zsh/oh-my-zsh/p10k, add aliases, add SSH key
+  Create user, add sudo, install zsh/oh-my-zsh/plvl10k, add aliases, add SSH key
 
 * **harden-ssh**
   Disable password authentication and optionally disable root login
